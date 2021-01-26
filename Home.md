@@ -1,0 +1,1 @@
+o mundo esta acabando por falta de oxigênio. os corredores foram para o espaço para viver em uma nave, eles disputam para viver.
